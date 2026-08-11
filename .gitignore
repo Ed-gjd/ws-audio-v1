@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 测试与验收
+online_check.py
+
+# 其他
+.DS_Store
+*.log

@@ -1,0 +1,8 @@
+.git
+__pycache__
+*.pyc
+.venv
+data
+test_ws_audio.py
+pytest.ini
+node_modules
